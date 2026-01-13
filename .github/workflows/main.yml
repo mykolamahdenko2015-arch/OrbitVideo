@@ -1,4 +1,4 @@
-name: Build and Test
+Tst: Build and Test
 
 on:
   push:
@@ -24,4 +24,3 @@ jobs:
 
     - name: Build project
       run: npm run build
-  Test
