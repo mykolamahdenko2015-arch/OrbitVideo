@@ -1,0 +1,8 @@
+{
+  "name": "OrbitVideo Platform",
+  "description": "A modern short-video sharing platform with vertical feed, social interaction, and AI-powered search capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
